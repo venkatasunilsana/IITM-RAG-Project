@@ -1,1 +1,1 @@
-# IITM-RAG-Agentic-AI-Project
+# IITM-RAG-Engineering-Agentic-AI-Project
